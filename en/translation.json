@@ -1,0 +1,450 @@
+{
+  "welcome": "Welcome",
+  "login": "Log In",
+  "signup": "Sign Up",
+  "settings": "Settings",
+  "profile": "Profile",
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "search": "Search",
+    "seeAll": "See all",
+    "viewAll": "View all",
+    "follow": "Follow",
+    "unfollow": "Unfollow",
+    "followed": "Followed!",
+    "unfollowed": "Unfollowed",
+    "error": "Something went wrong",
+    "success": "Success!",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "auth": {
+    "welcomeScreen": {
+      "title": "Done",
+      "tagline": "Commit to challenges. Build habits. Prove yourself to the community.",
+      "getStarted": "Get Started",
+      "haveAccount": "I already have an account",
+      "features": {
+        "createChallenges": {
+          "title": "Create Challenges",
+          "description": "Set public goals with real stakes"
+        },
+        "communityValidation": {
+          "title": "Community Validation",
+          "description": "The Tribunal votes on your proofs"
+        },
+        "earnKarma": {
+          "title": "Earn Karma",
+          "description": "Build your reputation over time"
+        }
+      },
+      "termsNotice": "By continuing, you agree to our Terms of Service and Privacy Policy"
+    },
+    "signIn": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to continue your journey",
+      "button": "Sign In",
+      "loading": "Signing in...",
+      "success": "Welcome back! 👋",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Sign up"
+    },
+    "signUp": {
+      "title": "Create your account",
+      "subtitle": "Join the community and start proving yourself",
+      "button": "Create Account",
+      "loading": "Creating account...",
+      "success": "Account created! Check your email to confirm. 🎉",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign in",
+      "confirmEmail": "Registration successful! Check your email to confirm your account."
+    },
+    "fields": {
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "John Doe",
+      "username": "Username",
+      "usernamePlaceholder": "johndoe"
+    },
+    "validation": {
+      "emailRequired": "Please enter a valid email address",
+      "passwordMin": "Password must be at least 6 characters",
+      "usernameMin": "Username must be at least 3 characters",
+      "usernameMax": "Username must be less than 20 characters",
+      "usernameFormat": "Username can only contain letters, numbers, and underscores",
+      "fullNameMin": "Full name must be at least 2 characters",
+      "fullNameMax": "Full name must be less than 50 characters"
+    },
+    "social": {
+      "orContinueWith": "Or continue with",
+      "google": "Sign in with Google",
+      "googleSuccess": "Welcome! 🎉"
+    }
+  },
+  "nav": {
+    "feed": "Feed",
+    "myProfile": "My Profile",
+    "faq": "FAQ",
+    "settings": "Settings",
+    "signIn": "Sign In",
+    "signOut": "Log Out",
+    "search": {
+      "placeholder": "Search challenges, users...",
+      "people": "People",
+      "challenges": "Challenges"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "viewAll": "View all",
+      "seeAll": "See all {{count}} notifications",
+      "empty": "No notifications yet"
+    }
+  },
+  "mobileNav": {
+    "feed": "Feed",
+    "profile": "Profile",
+    "signIn": "Sign In"
+  },
+  "feed": {
+    "title": "Your Feed",
+    "subtitle": "Discover challenges and follow people's journeys",
+    "empty": "No posts yet. Be the first to create a challenge!",
+    "endOfFeed": "You've seen all recent posts. Check back later for more!",
+    "loadError": "Failed to load feed. Please try again later."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Stay updated on your challenges",
+    "unreadCount": "You have {{count}} unread notification",
+    "unreadCountPlural": "You have {{count}} unread notifications",
+    "allCaughtUp": "All caught up!",
+    "markAllRead": "Mark all read",
+    "empty": {
+      "title": "No notifications yet",
+      "description": "When someone interacts with your posts or challenges, you'll see it here."
+    }
+  },
+  "profile": {
+    "userNotFound": "User not found",
+    "karma": "karma",
+    "followers": "followers",
+    "following": "following",
+    "editProfile": "Edit Profile",
+    "stats": {
+      "created": "Created",
+      "joined": "Joined",
+      "completed": "Completed",
+      "successRate": "Success Rate"
+    },
+    "threads": "Threads",
+    "noThreads": "No threads yet",
+    "noThreadsDescription": "Start a challenge or join one to see your journey here.",
+    "threadTypes": {
+      "created": "Created",
+      "committed": "Committed"
+    },
+    "challengeDuration": "{{days}}d challenge",
+    "karmaReward": "+{{amount}} karma"
+  },
+  "editProfileModal": {
+    "title": "Edit Profile",
+    "avatarHint": "Click the camera icon to upload a new photo",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your full name",
+    "username": "Username",
+    "usernamePlaceholder": "your_username",
+    "bio": "Bio",
+    "bioPlaceholder": "Tell us about yourself...",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "saving": "Saving...",
+    "success": "Profile updated successfully",
+    "error": {
+      "required": "Name and username are required",
+      "usernameLength": "Username must be at least 3 characters",
+      "usernameTaken": "Sorry, this nickname is already taken. Please choose another one.",
+      "usernameCooldown": "You can only change your username once every 30 days. Please wait {{days}} more day(s).",
+      "updateFailed": "Failed to update profile"
+    }
+  },
+  "toast": {
+    "success": {
+      "profileUpdated": "Profile updated successfully",
+      "followed": "Followed!",
+      "unfollowed": "Unfollowed",
+      "committed": "You committed to this challenge! Good luck! 🎯",
+      "welcome": "Welcome! 🎉",
+      "welcomeBack": "Welcome back! 👋",
+      "accountCreated": "Account created! Check your email to confirm. 🎉"
+    },
+    "error": {
+      "generic": "Something went wrong",
+      "followFailed": "Failed to update follow status",
+      "commitFailed": "Failed to join challenge",
+      "profileUpdateFailed": "Failed to update profile",
+      "usernameTaken": "This username is already taken",
+      "required": "Name and username are required",
+      "usernameLength": "Username must be at least 3 characters",
+      "threadNotFound": "Thread not found for this item"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "uk": "Українська"
+  },
+  "categories": {
+    "health": "Health",
+    "fitness": "Fitness",
+    "learning": "Learning",
+    "productivity": "Productivity",
+    "creativity": "Creativity",
+    "social": "Social",
+    "finance": "Finance",
+    "mindfulness": "Mindfulness",
+    "other": "Other"
+  },
+  "statusBadge": {
+    "voting": "Voting",
+    "active": "Active",
+    "rejected": "Rejected",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "pendingReview": "Pending Review",
+    "succeeded": "Succeeded",
+    "failed": "Failed"
+  },
+  "challengeCard": {
+    "justNow": "Just now",
+    "proofRequired": "Proof required",
+    "daysCount": "{{count}} days",
+    "karma": "karma",
+    "joined": "joined",
+    "daysLeft": "{{count}}d left",
+    "ended": "Ended",
+    "votingResults": "Voting Results",
+    "communityVote": "Community Vote",
+    "votingEnds": "Ends",
+    "votePrompt": "Should this challenge be approved? Your vote matters!",
+    "seeThread": "See Thread",
+    "commitToChallenge": "Commit to Challenge",
+    "alreadyCommitted": "Already committed",
+    "committed": "Committed"
+  },
+  "updateCard": {
+    "finalProof": "Final Proof",
+    "verifyProof": "Verify Proof",
+    "verifyPrompt": "Did this person successfully complete the challenge?"
+  },
+  "voteButtons": {
+    "votingEnded": "Voting ended"
+  },
+  "thread": {
+    "back": "Back",
+    "created": "Created",
+    "communityVote": "Community Vote",
+    "votingEnds": "Ends",
+    "votePrompt": "Should this challenge be approved? Your vote matters!",
+    "challengeDeclined": "Challenge Declined",
+    "votingResults": "Voting Results",
+    "days": "{{count}} days",
+    "karma": "{{count}} karma",
+    "participants": "{{count}} participants",
+    "proofRequired": "📋 Proof required:",
+    "submitProofBy": "Submit proof by:",
+    "commitToChallenge": "Commit to This Challenge",
+    "alreadyCommitted": "✓ You're already committed to this challenge",
+    "challengeNotApproved": "❌ This challenge was not approved by the community",
+    "myCommitment": "💪 My commitment:",
+    "updatesCount": "{{count}} update from @{{username}}",
+    "updatesCountPlural": "{{count}} updates from @{{username}}",
+    "finalProof": "🏆 Final Proof",
+    "system": "System",
+    "committed": "🚀 Committed",
+    "updateNumber": "Update #{{number}}",
+    "verifyProof": "Verify Proof",
+    "verifyPrompt": "Did this person successfully complete the challenge?",
+    "challengeAccepted": "Challenge Accepted",
+    "startedChallenge": "Started \"{{name}}\"",
+    "noUpdatesYet": "No updates yet. Check back later for progress on this challenge!",
+    "postFinalProof": "Post Final Proof",
+    "postUpdate": "Post Update",
+    "deadlinePassed": "❌ Deadline has passed",
+    "deadlinePassedDesc": "This challenge is no longer active. No updates or proofs can be submitted.",
+    "finalWindowHint": "Less than 24 hours left! Submit your final proof to complete the challenge.",
+    "updateHint": "Share your progress and keep the community updated on your journey.",
+    "challengeFailed": "Challenge Failed",
+    "challengeFailedDesc": "No proof submitted before deadline for \"{{name}}\".",
+    "communityDeclined": "Community Declined",
+    "communityDeclinedDesc": "\"{{name}}\" didn't pass community review.",
+    "communityApproved": "Community Approved ✓",
+    "communityApprovedDesc": "\"{{name}}\" passed community review. Ready for commitments.",
+    "proofNotVerified": "Proof Not Verified",
+    "proofNotVerifiedDesc": "Community could not verify completion.",
+    "challengeCompleted": "Challenge Completed ✓",
+    "challengeCompletedDesc": "Community verified. Karma awarded!",
+    "votingComplete": "Voting Complete",
+    "votingCompleteDesc": "The community voting period has ended."
+  },
+  "threadStatus": {
+    "created": "Created",
+    "committed": "Committed",
+    "voting": "Voting",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "failed": "Failed",
+    "unknown": "Unknown"
+  },
+  "deadline": {
+    "failed": "Failed",
+    "timeExpired": "Time expired — challenge failed",
+    "toSubmit": "to submit",
+    "windowDay": "🎯 Window Day —",
+    "leftToSubmitProof": "left to submit final proof",
+    "left": "left",
+    "daysLeft": "{{days}} days left",
+    "daysHoursLeft": "{{days}} days {{hours}}h left"
+  },
+  "commitModal": {
+    "title": "Are you sure you want to commit?",
+    "description": "Once you start, there is no way back. Please read the challenge details carefully before committing.",
+    "karmaReward": "karma reward",
+    "participants": "participants",
+    "noteLabel": "Why is this challenge important to you? (optional)",
+    "notePlaceholder": "Share your motivation... This will be visible to others who view your progress.",
+    "confirmButton": "I Commit to This Challenge"
+  },
+  "earlyProof": {
+    "title": "Submit Final Proof Early?",
+    "timeRemaining": "You still have {{time}} before the Window Day starts. Are you sure you want to submit your final proof now?",
+    "windowDayStarts": "Window Day starts",
+    "deadline": "Deadline",
+    "hint": "You can continue posting updates until the Window Day. Submitting early ends your chance to add more progress updates.",
+    "keepGoing": "Keep Going",
+    "submitAnyway": "Submit Anyway"
+  },
+  "comments": {
+    "viewAll": "View all {{count}} comments",
+    "placeholder": "Add a comment...",
+    "cannotAdd": "Cannot add comment",
+    "mustBeLoggedIn": "You must be logged in to comment",
+    "added": "Comment added!",
+    "addFailed": "Failed to add comment"
+  },
+  "createModal": {
+    "title": "Create",
+    "challenge": "Challenge",
+    "update": "Update",
+    "finalProof": "Final Proof",
+    "challengeTitle": "Challenge Title",
+    "challengeTitlePlaceholder": "e.g., No smoking for 60 days",
+    "category": "Category",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe your challenge, what you'll do, and why...",
+    "duration": "Duration (days)",
+    "karmaPerDay": "Karma/day (1-5)",
+    "karmaDay": "karma/day",
+    "totalReward": "Total Reward: {{amount}} karma points",
+    "howProve": "How will you prove it?",
+    "proofPlaceholder": "e.g., I will show nicotine-free test results every 20 days",
+    "selectChallenge": "Select Challenge",
+    "selectChallengePlaceholder": "Select a challenge...",
+    "noActiveChallenges": "You haven't joined any active challenges yet.",
+    "describeProof": "Describe Your Final Proof",
+    "yourUpdate": "Your Update",
+    "proofContentPlaceholder": "Describe how you completed this challenge and what evidence you're providing...",
+    "updateContentPlaceholder": "Share your progress, what you learned, or how you're feeling...",
+    "addPhoto": "Add Photo (optional)",
+    "clickToUpload": "Click to upload a photo",
+    "maxFileSize": "Max 5MB, JPG/JPEG/PNG/WEBP",
+    "imageOverYoutube": "Note: Image will be used instead of YouTube link",
+    "validYoutube": "Valid YouTube URL",
+    "invalidYoutube": "Please enter a valid YouTube URL",
+    "proofSubmissionTitle": "Final Proof Submission",
+    "proofSubmissionHint": "Your proof will be reviewed by the community. Make sure you provide clear evidence that you completed the challenge as described.",
+    "createChallenge": "Create Challenge",
+    "submitProof": "Submit Proof",
+    "postUpdate": "Post Update",
+    "submitting": "Submitting...",
+    "mustBeLoggedIn": "You must be logged in",
+    "fillRequired": "Please fill in all required fields",
+    "durationRange": "Duration must be between 1 and 180 days",
+    "challengeCreated": "Challenge created! It will go through community voting.",
+    "addContent": "Please add some content",
+    "noCommitThread": "Could not find your commitment thread for this challenge",
+    "uploadFailed": "Failed to upload image",
+    "invalidImage": "Please select an image file",
+    "imageTooLarge": "Image must be less than 5MB",
+    "proofSubmitted": "Final proof submitted for community review!",
+    "updatePosted": "Update posted!"
+  },
+  "settingsPage": {
+    "title": "Settings",
+    "subtitle": "Manage your account and preferences",
+    "account": "Account",
+    "editProfile": "Edit Profile",
+    "notifications": "Notifications",
+    "pushNotifications": "Push Notifications",
+    "pushNotificationsDesc": "Get notified about likes, comments, and challenge updates",
+    "challengeReminders": "Challenge Reminders",
+    "challengeRemindersDesc": "Daily reminders for your active challenges",
+    "votingResults": "Voting Results",
+    "votingResultsDesc": "Get notified when voting ends on your challenges",
+    "emailPreferences": "Email Preferences",
+    "weeklySummary": "Weekly Summary",
+    "weeklySummaryDesc": "Receive a weekly email with your progress",
+    "productUpdates": "Product Updates",
+    "productUpdatesDesc": "Learn about new features and improvements",
+    "dangerZone": "Danger Zone",
+    "logOut": "Log Out",
+    "logOutSuccess": "Logged out successfully",
+    "deleteAccount": "Delete Account",
+    "deleteAccountWarning": "This action cannot be undone. Please contact support.",
+    "language": "Language",
+    "languageDesc": "Choose your preferred language",
+    "security": "Security"
+  },
+  "security": {
+    "title": "Security",
+    "changeEmail": "Change Email",
+    "currentEmail": "Current Email",
+    "newEmail": "New Email",
+    "newEmailPlaceholder": "newemail@example.com",
+    "updateEmail": "Update Email",
+    "emailRequired": "Please enter a valid email address",
+    "emailConfirmationSent": "Confirmation links have been sent to BOTH your old and new email addresses. Please click both to finalize the change.",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "currentPasswordPlaceholder": "Enter your current password",
+    "currentPasswordRequired": "Please enter your current password",
+    "wrongPassword": "Current password is incorrect",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "At least 8 characters",
+    "confirmPassword": "Confirm New Password",
+    "confirmPasswordPlaceholder": "Re-enter new password",
+    "updatePassword": "Update Password",
+    "passwordMinLength": "Password must be at least 8 characters",
+    "passwordMismatch": "Passwords do not match",
+    "passwordUpdated": "Password updated successfully!",
+    "updating": "Updating...",
+    "verifyEmailFirst": "Please verify your current email before making security changes.",
+    "cancel": "Cancel"
+  },
+  "pushNotifications": {
+    "enabled": "Push notifications enabled!",
+    "disabled": "Push notifications disabled",
+    "permissionDenied": "Notification permission was denied. Please enable it in your browser settings.",
+    "error": "Failed to update push notification settings"
+  }
+}

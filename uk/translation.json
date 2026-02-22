@@ -1,0 +1,450 @@
+{
+  "welcome": "Ласкаво просимо",
+  "login": "Увійти",
+  "signup": "Зареєструватися",
+  "settings": "Налаштування",
+  "profile": "Профіль",
+  "common": {
+    "loading": "Завантаження...",
+    "save": "Зберегти",
+    "cancel": "Скасувати",
+    "back": "Назад",
+    "create": "Створити",
+    "edit": "Редагувати",
+    "delete": "Видалити",
+    "confirm": "Підтвердити",
+    "search": "Пошук",
+    "seeAll": "Переглянути все",
+    "viewAll": "Переглянути все",
+    "follow": "Підписатися",
+    "unfollow": "Відписатися",
+    "followed": "Підписано!",
+    "unfollowed": "Відписано",
+    "error": "Щось пішло не так",
+    "success": "Успішно!",
+    "required": "Обов'язкове",
+    "optional": "Необов'язкове"
+  },
+  "auth": {
+    "welcomeScreen": {
+      "title": "Done",
+      "tagline": "Приймай челенджі. Формуй звички. Доведи себе спільноті.",
+      "getStarted": "Почати",
+      "haveAccount": "Вже маю акаунт",
+      "features": {
+        "createChallenges": {
+          "title": "Створюй челенджі",
+          "description": "Встановлюй публічні цілі з реальною ставкою"
+        },
+        "communityValidation": {
+          "title": "Валідація спільнотою",
+          "description": "Трибунал голосує за твої докази"
+        },
+        "earnKarma": {
+          "title": "Заробляй карму",
+          "description": "Будуй свою репутацію з часом"
+        }
+      },
+      "termsNotice": "Продовжуючи, ви погоджуєтесь з Умовами використання та Політикою конфіденційності"
+    },
+    "signIn": {
+      "title": "З поверненням",
+      "subtitle": "Увійдіть, щоб продовжити",
+      "button": "Увійти",
+      "loading": "Входимо...",
+      "success": "З поверненням! 👋",
+      "noAccount": "Немає акаунту?",
+      "signUpLink": "Зареєструватися"
+    },
+    "signUp": {
+      "title": "Створіть акаунт",
+      "subtitle": "Приєднуйтесь до спільноти та доведіть себе",
+      "button": "Створити акаунт",
+      "loading": "Створюємо акаунт...",
+      "success": "Акаунт створено! Перевірте пошту для підтвердження. 🎉",
+      "hasAccount": "Вже є акаунт?",
+      "signInLink": "Увійти",
+      "confirmEmail": "Реєстрація успішна! Перевірте пошту для підтвердження."
+    },
+    "fields": {
+      "email": "Електронна пошта",
+      "emailPlaceholder": "you@example.com",
+      "password": "Пароль",
+      "passwordPlaceholder": "••••••••",
+      "fullName": "Повне ім'я",
+      "fullNamePlaceholder": "Іван Петренко",
+      "username": "Ім'я користувача",
+      "usernamePlaceholder": "ivanpetrenko"
+    },
+    "validation": {
+      "emailRequired": "Будь ласка, введіть дійсну адресу електронної пошти",
+      "passwordMin": "Пароль має містити щонайменше 6 символів",
+      "usernameMin": "Ім'я користувача має містити щонайменше 3 символи",
+      "usernameMax": "Ім'я користувача має бути коротшим за 20 символів",
+      "usernameFormat": "Ім'я користувача може містити лише літери, цифри та підкреслення",
+      "fullNameMin": "Повне ім'я має містити щонайменше 2 символи",
+      "fullNameMax": "Повне ім'я має бути коротшим за 50 символів"
+    },
+    "social": {
+      "orContinueWith": "Або продовжити через",
+      "google": "Увійти через Google",
+      "googleSuccess": "Ласкаво просимо! 🎉"
+    }
+  },
+  "nav": {
+    "feed": "Стрічка",
+    "myProfile": "Профіль",
+    "faq": "FAQ",
+    "settings": "Налаштування",
+    "signIn": "Увійти",
+    "signOut": "Вийти",
+    "search": {
+      "placeholder": "Пошук челенджів, користувачів...",
+      "people": "Люди",
+      "challenges": "Челенджі"
+    },
+    "notifications": {
+      "title": "Сповіщення",
+      "viewAll": "Переглянути все",
+      "seeAll": "Переглянути всі {{count}} сповіщень",
+      "empty": "Сповіщень поки немає"
+    }
+  },
+  "mobileNav": {
+    "feed": "Стрічка",
+    "profile": "Профіль",
+    "signIn": "Увійти"
+  },
+  "feed": {
+    "title": "Ваша стрічка",
+    "subtitle": "Відкривайте челенджі та слідкуйте за подорожами інших",
+    "empty": "Поки немає публікацій. Будьте першим, хто створить челендж!",
+    "endOfFeed": "Ви переглянули всі останні публікації. Поверніться пізніше!",
+    "loadError": "Не вдалося завантажити стрічку. Спробуйте пізніше."
+  },
+  "notifications": {
+    "title": "Сповіщення",
+    "subtitle": "Будьте в курсі своїх челенджів",
+    "unreadCount": "У вас {{count}} непрочитане сповіщення",
+    "unreadCountPlural": "У вас {{count}} непрочитаних сповіщень",
+    "allCaughtUp": "Все прочитано!",
+    "markAllRead": "Позначити все прочитаним",
+    "empty": {
+      "title": "Сповіщень поки немає",
+      "description": "Коли хтось взаємодіє з вашими публікаціями чи челенджами, ви побачите це тут."
+    }
+  },
+  "profile": {
+    "userNotFound": "Користувача не знайдено",
+    "karma": "карма",
+    "followers": "підписників",
+    "following": "підписок",
+    "editProfile": "Редагувати профіль",
+    "stats": {
+      "created": "Створено",
+      "joined": "Приєднався",
+      "completed": "Виконано",
+      "successRate": "Успішність"
+    },
+    "threads": "Треди",
+    "noThreads": "Тредів поки немає",
+    "noThreadsDescription": "Створіть або приєднайтеся до челенджу, щоб побачити свій шлях тут.",
+    "threadTypes": {
+      "created": "Створено",
+      "committed": "Приєднався"
+    },
+    "challengeDuration": "{{days}}д челендж",
+    "karmaReward": "+{{amount}} карми"
+  },
+  "editProfileModal": {
+    "title": "Редагувати профіль",
+    "avatarHint": "Натисніть на іконку камери, щоб завантажити нове фото",
+    "fullName": "Повне ім'я",
+    "fullNamePlaceholder": "Ваше повне ім'я",
+    "username": "Ім'я користувача",
+    "usernamePlaceholder": "ваше_імя",
+    "bio": "Біографія",
+    "bioPlaceholder": "Розкажіть про себе...",
+    "cancel": "Скасувати",
+    "save": "Зберегти зміни",
+    "saving": "Збереження...",
+    "success": "Профіль успішно оновлено",
+    "error": {
+      "required": "Ім'я та ім'я користувача обов'язкові",
+      "usernameLength": "Ім'я користувача має містити щонайменше 3 символи",
+      "usernameTaken": "Вибачте, цей нікнейм вже зайнятий. Будь ласка, оберіть інший.",
+      "usernameCooldown": "Змінювати нікнейм можна лише раз на 30 днів. Зачекайте ще {{days}} дн.",
+      "updateFailed": "Не вдалося оновити профіль"
+    }
+  },
+  "toast": {
+    "success": {
+      "profileUpdated": "Профіль успішно оновлено",
+      "followed": "Підписано!",
+      "unfollowed": "Відписано",
+      "committed": "Ви приєднались до челенджу! Успіхів! 🎯",
+      "welcome": "Ласкаво просимо! 🎉",
+      "welcomeBack": "З поверненням! 👋",
+      "accountCreated": "Акаунт створено! Перевірте пошту для підтвердження. 🎉"
+    },
+    "error": {
+      "generic": "Щось пішло не так",
+      "followFailed": "Не вдалося оновити статус підписки",
+      "commitFailed": "Не вдалося приєднатися до челенджу",
+      "profileUpdateFailed": "Не вдалося оновити профіль",
+      "usernameTaken": "Це ім'я користувача вже зайняте",
+      "required": "Ім'я та ім'я користувача обов'язкові",
+      "usernameLength": "Ім'я користувача має містити щонайменше 3 символи",
+      "threadNotFound": "Тред не знайдено для цього елемента"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "uk": "Українська"
+  },
+  "categories": {
+    "health": "Здоров'я",
+    "fitness": "Фітнес",
+    "learning": "Навчання",
+    "productivity": "Продуктивність",
+    "creativity": "Творчість",
+    "social": "Соціальне",
+    "finance": "Фінанси",
+    "mindfulness": "Усвідомленість",
+    "other": "Інше"
+  },
+  "statusBadge": {
+    "voting": "Голосування",
+    "active": "Активний",
+    "rejected": "Відхилено",
+    "completed": "Завершено",
+    "inProgress": "В процесі",
+    "pendingReview": "На перевірці",
+    "succeeded": "Успішно",
+    "failed": "Провалено"
+  },
+  "challengeCard": {
+    "justNow": "Щойно",
+    "proofRequired": "Потрібне підтвердження",
+    "daysCount": "{{count}} днів",
+    "karma": "карма",
+    "joined": "приєдналися",
+    "daysLeft": "{{count}}д залишилось",
+    "ended": "Завершено",
+    "votingResults": "Результати голосування",
+    "communityVote": "Голосування спільноти",
+    "votingEnds": "Закінчується",
+    "votePrompt": "Чи варто схвалити цей челендж? Ваш голос має значення!",
+    "seeThread": "Переглянути тред",
+    "commitToChallenge": "Приєднатися до челенджу",
+    "alreadyCommitted": "Вже приєднався",
+    "committed": "Приєднався"
+  },
+  "updateCard": {
+    "finalProof": "Фінальний доказ",
+    "verifyProof": "Перевірити доказ",
+    "verifyPrompt": "Чи успішно ця людина завершила челендж?"
+  },
+  "voteButtons": {
+    "votingEnded": "Голосування завершено"
+  },
+  "thread": {
+    "back": "Назад",
+    "created": "Створено",
+    "communityVote": "Голосування спільноти",
+    "votingEnds": "Закінчується",
+    "votePrompt": "Чи варто схвалити цей челендж? Ваш голос має значення!",
+    "challengeDeclined": "Челендж відхилено",
+    "votingResults": "Результати голосування",
+    "days": "{{count}} днів",
+    "karma": "{{count}} карма",
+    "participants": "{{count}} учасників",
+    "proofRequired": "📋 Потрібне підтвердження:",
+    "submitProofBy": "Подати доказ до:",
+    "commitToChallenge": "Приєднатися до челенджу",
+    "alreadyCommitted": "✓ Ви вже приєднались до цього челенджу",
+    "challengeNotApproved": "❌ Цей челендж не був схвалений спільнотою",
+    "myCommitment": "💪 Моє зобов'язання:",
+    "updatesCount": "{{count}} оновлення від @{{username}}",
+    "updatesCountPlural": "{{count}} оновлень від @{{username}}",
+    "finalProof": "🏆 Фінальний доказ",
+    "system": "Система",
+    "committed": "🚀 Приєднався",
+    "updateNumber": "Оновлення #{{number}}",
+    "verifyProof": "Перевірити доказ",
+    "verifyPrompt": "Чи успішно ця людина завершила челендж?",
+    "challengeAccepted": "Челендж прийнято",
+    "startedChallenge": "Розпочав \"{{name}}\"",
+    "noUpdatesYet": "Оновлень поки немає. Поверніться пізніше!",
+    "postFinalProof": "Подати фінальний доказ",
+    "postUpdate": "Опублікувати оновлення",
+    "deadlinePassed": "❌ Дедлайн минув",
+    "deadlinePassedDesc": "Цей челендж більше не активний. Оновлення та докази подати неможливо.",
+    "finalWindowHint": "Менше 24 годин! Подайте фінальний доказ для завершення челенджу.",
+    "updateHint": "Поділіться прогресом та тримайте спільноту в курсі.",
+    "challengeFailed": "Челендж провалено",
+    "challengeFailedDesc": "Доказ не було подано до дедлайну для \"{{name}}\".",
+    "communityDeclined": "Спільнота відхилила",
+    "communityDeclinedDesc": "\"{{name}}\" не пройшов перевірку спільноти.",
+    "communityApproved": "Спільнота схвалила ✓",
+    "communityApprovedDesc": "\"{{name}}\" пройшов перевірку спільноти. Готовий до приєднання.",
+    "proofNotVerified": "Доказ не підтверджено",
+    "proofNotVerifiedDesc": "Спільнота не змогла підтвердити виконання.",
+    "challengeCompleted": "Челендж завершено ✓",
+    "challengeCompletedDesc": "Спільнота підтвердила. Карму нараховано!",
+    "votingComplete": "Голосування завершено",
+    "votingCompleteDesc": "Період голосування спільноти закінчився."
+  },
+  "threadStatus": {
+    "created": "Створено",
+    "committed": "Приєднався",
+    "voting": "Голосування",
+    "approved": "Схвалено",
+    "rejected": "Відхилено",
+    "completed": "Завершено",
+    "inProgress": "В процесі",
+    "failed": "Провалено",
+    "unknown": "Невідомо"
+  },
+  "deadline": {
+    "failed": "Провалено",
+    "timeExpired": "Час вичерпано — челендж провалено",
+    "toSubmit": "для подачі",
+    "windowDay": "🎯 Вікно подачі —",
+    "leftToSubmitProof": "до подачі фінального доказу",
+    "left": "залишилось",
+    "daysLeft": "{{days}} днів залишилось",
+    "daysHoursLeft": "{{days}} днів {{hours}}г залишилось"
+  },
+  "commitModal": {
+    "title": "Ви впевнені, що хочете приєднатися?",
+    "description": "Після початку зворотного шляху немає. Уважно прочитайте деталі челенджу перед тим, як приєднатися.",
+    "karmaReward": "нагорода карми",
+    "participants": "учасників",
+    "noteLabel": "Чому цей челендж важливий для вас? (необов'язково)",
+    "notePlaceholder": "Поділіться своєю мотивацією... Це побачать інші, хто переглядатиме ваш прогрес.",
+    "confirmButton": "Я приєднуюся до челенджу"
+  },
+  "earlyProof": {
+    "title": "Подати фінальний доказ раніше?",
+    "timeRemaining": "У вас ще залишилось {{time}} до початку Вікна подачі. Ви впевнені, що хочете подати фінальний доказ зараз?",
+    "windowDayStarts": "Вікно подачі починається",
+    "deadline": "Дедлайн",
+    "hint": "Ви можете продовжувати публікувати оновлення до Вікна подачі. Рання подача завершує можливість додавати оновлення прогресу.",
+    "keepGoing": "Продовжити",
+    "submitAnyway": "Подати все одно"
+  },
+  "comments": {
+    "viewAll": "Переглянути всі {{count}} коментарів",
+    "placeholder": "Додати коментар...",
+    "cannotAdd": "Не вдалося додати коментар",
+    "mustBeLoggedIn": "Ви повинні увійти, щоб коментувати",
+    "added": "Коментар додано!",
+    "addFailed": "Не вдалося додати коментар"
+  },
+  "createModal": {
+    "title": "Створити",
+    "challenge": "Челендж",
+    "update": "Оновлення",
+    "finalProof": "Фінальний доказ",
+    "challengeTitle": "Назва челенджу",
+    "challengeTitlePlaceholder": "напр., Не курити 60 днів",
+    "category": "Категорія",
+    "description": "Опис",
+    "descriptionPlaceholder": "Опишіть свій челендж, що ви будете робити і чому...",
+    "duration": "Тривалість (днів)",
+    "karmaPerDay": "Карма/день (1-5)",
+    "karmaDay": "карма/день",
+    "totalReward": "Загальна нагорода: {{amount}} очок карми",
+    "howProve": "Як ви це доведете?",
+    "proofPlaceholder": "напр., Я покажу результати тесту без нікотину кожні 20 днів",
+    "selectChallenge": "Обрати челендж",
+    "selectChallengePlaceholder": "Оберіть челендж...",
+    "noActiveChallenges": "Ви ще не приєднались до жодного активного челенджу.",
+    "describeProof": "Опишіть ваш фінальний доказ",
+    "yourUpdate": "Ваше оновлення",
+    "proofContentPlaceholder": "Опишіть, як ви завершили цей челендж і які докази надаєте...",
+    "updateContentPlaceholder": "Поділіться прогресом, що ви дізналися або як себе почуваєте...",
+    "addPhoto": "Додати фото (необов'язково)",
+    "clickToUpload": "Натисніть, щоб завантажити фото",
+    "maxFileSize": "Макс. 5МБ, JPG/JPEG/PNG/WEBP",
+    "imageOverYoutube": "Примітка: Зображення буде використано замість посилання YouTube",
+    "validYoutube": "Дійсне посилання YouTube",
+    "invalidYoutube": "Будь ласка, введіть дійсне посилання YouTube",
+    "proofSubmissionTitle": "Подача фінального доказу",
+    "proofSubmissionHint": "Ваш доказ буде перевірений спільнотою. Переконайтеся, що ви надаєте чіткі докази завершення челенджу.",
+    "createChallenge": "Створити челендж",
+    "submitProof": "Подати доказ",
+    "postUpdate": "Опублікувати оновлення",
+    "submitting": "Відправляємо...",
+    "mustBeLoggedIn": "Ви повинні увійти в акаунт",
+    "fillRequired": "Будь ласка, заповніть усі обов'язкові поля",
+    "durationRange": "Тривалість має бути від 1 до 180 днів",
+    "challengeCreated": "Челендж створено! Він пройде голосування спільноти.",
+    "addContent": "Будь ласка, додайте контент",
+    "noCommitThread": "Не вдалося знайти ваш тред приєднання до цього челенджу",
+    "uploadFailed": "Не вдалося завантажити зображення",
+    "invalidImage": "Будь ласка, оберіть файл зображення",
+    "imageTooLarge": "Зображення має бути менше 5МБ",
+    "proofSubmitted": "Фінальний доказ подано на перевірку спільноті!",
+    "updatePosted": "Оновлення опубліковано!"
+  },
+  "settingsPage": {
+    "title": "Налаштування",
+    "subtitle": "Керуйте своїм обліковим записом та налаштуваннями",
+    "account": "Обліковий запис",
+    "editProfile": "Редагувати профіль",
+    "notifications": "Сповіщення",
+    "pushNotifications": "Push-сповіщення",
+    "pushNotificationsDesc": "Отримуйте сповіщення про вподобання, коментарі та оновлення челенджів",
+    "challengeReminders": "Нагадування про челенджі",
+    "challengeRemindersDesc": "Щоденні нагадування про ваші активні челенджі",
+    "votingResults": "Результати голосування",
+    "votingResultsDesc": "Отримуйте сповіщення, коли голосування за ваші челенджі закінчується",
+    "emailPreferences": "Налаштування пошти",
+    "weeklySummary": "Тижневий звіт",
+    "weeklySummaryDesc": "Отримуйте щотижневий звіт про ваш прогрес",
+    "productUpdates": "Оновлення продукту",
+    "productUpdatesDesc": "Дізнавайтеся про нові функції та покращення",
+    "dangerZone": "Небезпечна зона",
+    "logOut": "Вийти",
+    "logOutSuccess": "Ви успішно вийшли",
+    "deleteAccount": "Видалити обліковий запис",
+    "deleteAccountWarning": "Цю дію неможливо скасувати. Зверніться до служби підтримки.",
+    "language": "Мова",
+    "languageDesc": "Оберіть бажану мову",
+    "security": "Безпека"
+  },
+  "security": {
+    "title": "Безпека",
+    "changeEmail": "Змінити електронну пошту",
+    "currentEmail": "Поточна пошта",
+    "newEmail": "Нова пошта",
+    "newEmailPlaceholder": "newmail@example.com",
+    "updateEmail": "Оновити пошту",
+    "emailRequired": "Будь ласка, введіть дійсну адресу електронної пошти",
+    "emailConfirmationSent": "Посилання для підтвердження надіслано на ОБИДВІ адреси — стару та нову. Натисніть обидва, щоб завершити зміну.",
+    "changePassword": "Змінити пароль",
+    "currentPassword": "Поточний пароль",
+    "currentPasswordPlaceholder": "Введіть поточний пароль",
+    "currentPasswordRequired": "Будь ласка, введіть поточний пароль",
+    "wrongPassword": "Поточний пароль невірний",
+    "newPassword": "Новий пароль",
+    "newPasswordPlaceholder": "Мінімум 8 символів",
+    "confirmPassword": "Підтвердити новий пароль",
+    "confirmPasswordPlaceholder": "Введіть новий пароль ще раз",
+    "updatePassword": "Оновити пароль",
+    "passwordMinLength": "Пароль має містити щонайменше 8 символів",
+    "passwordMismatch": "Паролі не збігаються",
+    "passwordUpdated": "Пароль успішно оновлено!",
+    "updating": "Оновлення...",
+    "verifyEmailFirst": "Будь ласка, підтвердіть поточну пошту, перш ніж вносити зміни безпеки.",
+    "cancel": "Скасувати"
+  },
+  "pushNotifications": {
+    "enabled": "Push-сповіщення увімкнено!",
+    "disabled": "Push-сповіщення вимкнено",
+    "permissionDenied": "Дозвіл на сповіщення відхилено. Увімкніть його в налаштуваннях браузера.",
+    "error": "Не вдалося оновити налаштування push-сповіщень"
+  }
+}
